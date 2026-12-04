@@ -12,11 +12,15 @@ Usage (from the project root):
     python scripts/02_download_reads.py --dataset karius --runs-file data/metadata/selected_samples.tsv
 
 Files already downloaded with a correct checksum are skipped, so it is safe to re-run.
+Failed downloads are retried up to 5 times (HTTPS, then FTP), with growing pauses.
 Output: data/raw/<dataset>/<run>.fastq.gz
 """
 import argparse
 import hashlib
+import shutil
 import sys
+import time
+import urllib.request
 from pathlib import Path
 
 import pandas as pd
@@ -33,14 +37,41 @@ def md5sum(path: Path, chunk: int = 1 << 20) -> str:
     return h.hexdigest()
 
 
-def download(url: str, dest: Path) -> None:
-    tmp = dest.with_suffix(dest.suffix + ".part")
-    with requests.get(url, stream=True, timeout=(30, 300)) as r:
+def _fetch_https(path: str, tmp: Path) -> None:
+    with requests.get("https://" + path, stream=True, timeout=(30, 300)) as r:
         r.raise_for_status()
         with open(tmp, "wb") as fh:
             for block in r.iter_content(1 << 20):
                 fh.write(block)
-    tmp.replace(dest)
+
+
+def _fetch_ftp(path: str, tmp: Path) -> None:
+    with urllib.request.urlopen("ftp://" + path, timeout=300) as r, open(tmp, "wb") as fh:
+        shutil.copyfileobj(r, fh, 1 << 20)
+
+
+def download(path: str, dest: Path, attempts: int = 5) -> None:
+    """Download an ENA file, retrying with growing pauses.
+
+    ENA often refuses connections when many requests arrive quickly
+    ("Connection refused" / "connection reset"), so each attempt tries HTTPS
+    and then plain FTP, and waits longer before the next attempt.
+    """
+    tmp = dest.with_suffix(dest.suffix + ".part")
+    last_err = None
+    for attempt in range(1, attempts + 1):
+        for fetch in (_fetch_https, _fetch_ftp):
+            try:
+                fetch(path, tmp)
+                tmp.replace(dest)
+                return
+            except Exception as err:  # network errors differ between HTTPS and FTP
+                last_err = err
+        if attempt < attempts:
+            wait = 15 * attempt
+            print(f"retry in {wait}s ...", end=" ", flush=True)
+            time.sleep(wait)
+    raise ConnectionError(f"{type(last_err).__name__}: {last_err}")
 
 
 def read_run_list(args) -> list[str] | None:
@@ -97,8 +128,8 @@ def main() -> None:
                 continue
             print(f"[{i}/{len(runs)}] {dest.name}: downloading ...", end=" ", flush=True)
             try:
-                download("https://" + url, dest)
-            except requests.RequestException as err:
+                download(url, dest)
+            except ConnectionError as err:
                 print(f"FAILED ({err})")
                 failed.append(dest.name)
                 continue
@@ -106,6 +137,7 @@ def main() -> None:
             print("OK" if ok else "CHECKSUM MISMATCH")
             if not ok:
                 failed.append(dest.name)
+            time.sleep(1)  # be gentle with the ENA server
 
     if failed:
         sys.exit(f"\n{len(failed)} file(s) failed: {', '.join(failed)} - re-run the same command to retry.")
