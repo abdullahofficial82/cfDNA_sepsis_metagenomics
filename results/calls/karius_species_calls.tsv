@@ -1,0 +1,30 @@
+run_accession	expected_pathogen	species	reads	distinct_minimizers	rpm	max_control_rpm	fold_over_controls	status
+SRR8288643	Streptococcus pneumoniae	Chryseobacterium indologenes	7	33	10.97	44.35	0.2	background (in controls)
+SRR8288643	Streptococcus pneumoniae	Streptococcus pneumoniae	9	77	14.1	0.0	absent in controls	detected
+SRR8288643	Streptococcus pneumoniae	Bradyrhizobium sp. BTAi1	3	19	4.7	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Acidovorax temperans	2	13	3.13	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Acinetobacter lwoffii	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Legionella sainthelensi	1	1	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Bradyrhizobium sp. WCU1	1	4	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Acinetobacter vivianii	1	1	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Bacteroides thetaiotaomicron	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Pseudomonas lundensis	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Rhizobium sp. X9	1	8	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Mycobacterium paragordonae	1	3	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Ottowia sp. SB7-C50	1	1	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Roseateles sp. So40a	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Rhodopseudomonas palustris	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Sphingomonas melonis	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Serratia bockelmannii	1	3	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Sphingomonas paucimobilis	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Sphingomonas sp. FARSPH	1	1	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Terribium terrae	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288643	Streptococcus pneumoniae	Vedamuthuvirus Q33	1	2	1.57	0.0	absent in controls	low evidence
+SRR8288806	Enterococcus faecalis	Enterococcus faecalis	2930	230	6347.87	0.0	absent in controls	detected
+SRR8288806	Enterococcus faecalis	Escherichia coli	1155	94	2502.32	0.0	absent in controls	detected
+SRR8289021	Klebsiella pneumoniae	Klebsiella quasipneumoniae	9440	1316	15190.11	0.0	absent in controls	detected
+SRR8289086	Staphylococcus aureus	Chryseobacterium indologenes	14	52	18.57	44.35	0.4	background (in controls)
+SRR8289086	Staphylococcus aureus	Rothia mucilaginosa	39	81	51.74	0.0	absent in controls	detected
+SRR8289086	Staphylococcus aureus	Limosilactobacillus fermentum	24	65	31.84	0.0	absent in controls	detected
+SRR8289358	Candida albicans	Candida albicans	22	137	41.74	0.0	absent in controls	detected
+SRR8289439	Escherichia coli	Escherichia coli	381	160	491.56	0.0	absent in controls	detected

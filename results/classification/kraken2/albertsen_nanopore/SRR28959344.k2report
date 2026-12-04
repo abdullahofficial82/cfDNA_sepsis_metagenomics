@@ -1,0 +1,22 @@
+ 89.31	2297	2297	0	0	U	0	unclassified
+ 10.69	275	1	4111	3862	R	1	root
+ 10.58	272	1	4043	3790	R1	131567	  cellular organisms
+ 10.54	271	14	4036	3786	D	2	    Bacteria
+  9.99	257	1	3867	3614	K	3379134	      Pseudomonadati
+  9.95	256	2	3847	3602	P	1224	        Pseudomonadota
+  9.88	254	5	3817	3569	C	1236	          Gammaproteobacteria
+  9.68	249	15	3698	3472	O	91347	            Enterobacterales
+  9.10	234	211	3508	3303	F	543	              Enterobacteriaceae
+  0.89	23	10	446	419	G	561	                Escherichia
+  0.51	13	13	355	331	S	562	                  Escherichia coli
+  0.08	2	0	33	32	R1	10239	  Viruses
+  0.08	2	0	33	32	R2	2731341	    Duplodnaviria
+  0.08	2	0	33	32	K	2731360	      Heunggongvirae
+  0.08	2	0	33	32	P	2731361	        Peploviricota
+  0.08	2	0	33	32	C	2731363	          Herviviricetes
+  0.08	2	0	33	32	O	548681	            Herpesvirales
+  0.08	2	0	33	32	F	3044472	              Orthoherpesviridae
+  0.08	2	0	33	32	F1	10357	                Betaherpesvirinae
+  0.08	2	0	33	32	G	10358	                  Cytomegalovirus
+  0.08	2	0	33	32	S	3050295	                    Cytomegalovirus humanbeta5
+  0.08	2	2	33	32	S1	10359	                      Human betaherpesvirus 5

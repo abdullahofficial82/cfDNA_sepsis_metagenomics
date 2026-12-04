@@ -1,0 +1,12 @@
+ 91.03	5907	5907	0	0	U	0	unclassified
+  8.97	582	1	5739	5132	R	1	root
+  8.95	581	1	5734	5128	R1	131567	  cellular organisms
+  8.94	580	10	5724	5121	D	2	    Bacteria
+  8.78	570	0	5674	5071	K	1783272	      Bacillati
+  8.78	570	2	5660	5061	P	1239	        Bacillota
+  8.75	568	18	5643	5054	C	91061	          Bacilli
+  8.48	550	10	5537	5002	O	1385	            Caryophanales
+  8.32	540	5	5488	4973	F	90964	              Staphylococcaceae
+  8.24	535	62	5454	4935	G	1279	                Staphylococcus
+  7.27	472	472	4957	4447	S	1282	                  Staphylococcus epidermidis
+  0.02	1	1	1	1	S	586733	                  Staphylococcus devriesei

@@ -1,0 +1,19 @@
+100.00	102	0	R	1	root
+100.00	102	0	R1	131567	  cellular organisms
+100.00	102	0	D	2	    Bacteria
+100.00	102	0	K	3379134	      Pseudomonadati
+82.88	84	0	P	1224	        Pseudomonadota
+82.88	84	0	C	28211	          Alphaproteobacteria
+82.88	84	0	O	356	            Hyphomicrobiales
+82.88	84	0	F	119045	              Methylobacteriaceae
+82.88	84	0	G	407	                Methylobacterium
+82.88	84	84	S	374432	                  Methylobacterium tardum
+17.12	17	0	K1	1783270	        FCB group
+17.12	17	0	K2	68336	          Bacteroidota/Chlorobiota group
+17.12	17	0	P	976	            Bacteroidota
+17.12	17	0	C	117743	              Flavobacteriia
+17.12	17	0	O	200644	                Flavobacteriales
+17.12	17	0	F	2762318	                  Weeksellaceae
+17.12	17	0	F1	2782232	                    Chryseobacterium group
+17.12	17	0	G	59732	                      Chryseobacterium
+17.12	17	17	S	253	                        Chryseobacterium indologenes

@@ -1,0 +1,12 @@
+ 92.53	161	161	0	0	U	0	unclassified
+  7.47	13	0	120	119	R	1	root
+  7.47	13	0	120	119	R1	131567	  cellular organisms
+  7.47	13	0	120	119	D	2	    Bacteria
+  7.47	13	0	119	118	K	3379134	      Pseudomonadati
+  7.47	13	1	119	118	P	1224	        Pseudomonadota
+  6.90	12	1	115	114	C	1236	          Gammaproteobacteria
+  6.32	11	0	111	110	O	72274	            Pseudomonadales
+  6.32	11	2	111	110	F	135621	              Pseudomonadaceae
+  5.17	9	8	103	102	G	286	                Pseudomonas
+  0.57	1	0	19	19	G1	136841	                  Pseudomonas aeruginosa group
+  0.57	1	1	14	14	S	287	                    Pseudomonas aeruginosa

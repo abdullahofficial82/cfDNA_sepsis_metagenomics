@@ -1,0 +1,113 @@
+ 99.95	538789	538789	0	0	U	0	unclassified
+  0.05	254	0	1777	1651	R	1	root
+  0.05	254	0	1773	1648	R1	131567	  cellular organisms
+  0.05	254	8	1724	1613	D	2	    Bacteria
+  0.04	221	0	1414	1347	K	3379134	      Pseudomonadati
+  0.04	207	4	1291	1244	P	1224	        Pseudomonadota
+  0.03	163	3	978	954	C	28211	          Alphaproteobacteria
+  0.03	153	4	901	886	O	356	            Hyphomicrobiales
+  0.03	139	1	794	786	F	41294	              Nitrobacteraceae
+  0.03	138	70	753	747	G	374	                Bradyrhizobium
+  0.01	66	57	361	360	G1	2631580	                  unclassified Bradyrhizobium
+  0.00	4	4	22	22	S	3457316	                    Bradyrhizobium sp. WCU1
+  0.00	3	3	18	18	S	288000	                    Bradyrhizobium sp. BTAi1
+  0.00	1	1	1	1	S	3140245	                    Bradyrhizobium sp. B124
+  0.00	1	1	1	1	S	1404888	                    Bradyrhizobium sp. 1(2017)
+  0.00	1	0	1	1	S	44255	                  Bradyrhizobium oligotrophicum
+  0.00	1	1	1	1	S1	1245469	                    Bradyrhizobium oligotrophicum S58
+  0.00	1	1	1	1	S	2854389	                  Bradyrhizobium prioriisuperbiae
+  0.00	8	0	48	46	F	82115	              Rhizobiaceae
+  0.00	8	7	46	44	F1	227290	                Rhizobium/Agrobacterium group
+  0.00	1	1	6	4	G	357	                  Agrobacterium
+  0.00	1	0	5	4	F	69277	              Phyllobacteriaceae
+  0.00	1	0	2	2	G	28100	                Phyllobacterium
+  0.00	1	0	2	2	G1	2638441	                  unclassified Phyllobacterium
+  0.00	1	1	2	2	S	3026079	                    Phyllobacterium sp. T2-21
+  0.00	1	1	14	12	F	119045	              Methylobacteriaceae
+  0.00	7	0	46	41	O	204457	            Sphingomonadales
+  0.00	3	0	14	13	F	41297	              Sphingomonadaceae
+  0.00	3	3	14	13	G	13687	                Sphingomonas
+  0.00	3	0	16	16	F	3423717	              Sphingobiaceae
+  0.00	3	1	16	16	G	165695	                Sphingobium
+  0.00	1	1	2	2	S	121428	                  Sphingobium xenophagum
+  0.00	1	1	7	7	S	135719	                  Sphingobium amiense
+  0.00	1	0	1	1	F	3423719	              Sphingorhabdaceae
+  0.00	1	0	1	1	G	1434046	                Sphingorhabdus
+  0.00	1	0	1	1	G1	2614947	                  unclassified Sphingorhabdus
+  0.00	1	1	1	1	S	1902408	                    Sphingorhabdus sp.
+  0.01	29	1	194	182	C	1236	          Gammaproteobacteria
+  0.00	14	2	86	81	O	91347	            Enterobacterales
+  0.00	12	0	59	59	F	1903411	              Yersiniaceae
+  0.00	12	12	56	56	G	613	                Serratia
+  0.00	6	0	48	44	O	72274	            Pseudomonadales
+  0.00	6	2	48	44	F	135621	              Pseudomonadaceae
+  0.00	4	4	38	36	G	286	                Pseudomonas
+  0.00	5	0	23	23	O	2887326	            Moraxellales
+  0.00	5	0	23	23	F	468	              Moraxellaceae
+  0.00	5	3	23	23	G	469	                Acinetobacter
+  0.00	1	1	1	1	S	40215	                  Acinetobacter junii
+  0.00	1	1	2	2	G1	196816	                  unclassified Acinetobacter
+  0.00	3	0	20	19	O	135614	            Lysobacterales
+  0.00	3	0	18	18	F	32033	              Lysobacteraceae
+  0.00	3	3	17	17	G	40323	                Stenotrophomonas
+  0.00	11	0	88	77	C	28216	          Betaproteobacteria
+  0.00	10	0	79	69	O	80840	            Burkholderiales
+  0.00	5	2	41	33	F	119060	              Burkholderiaceae
+  0.00	3	0	21	19	G	48736	                Ralstonia
+  0.00	3	3	12	10	G1	209769	                  unclassified Ralstonia
+  0.00	4	1	26	25	F	80864	              Comamonadaceae
+  0.00	1	0	5	5	G	283	                Comamonas
+  0.00	1	1	5	5	S	285	                  Comamonas testosteroni
+  0.00	1	1	7	7	G	80865	                Delftia
+  0.00	1	0	2	2	G	201096	                Alicycliphilus
+  0.00	1	1	2	2	S	179636	                  Alicycliphilus denitrificans
+  0.00	1	1	8	7	F	506	              Alcaligenaceae
+  0.00	1	0	3	3	O	32003	            Nitrosomonadales
+  0.00	1	0	3	3	F	2008793	              Sterolibacteriaceae
+  0.00	1	0	2	2	G	378210	                Methyloversatilis
+  0.00	1	0	2	2	G1	2639971	                  unclassified Methyloversatilis
+  0.00	1	1	2	2	S	2569862	                    Methyloversatilis sp.
+  0.00	14	0	93	85	K1	1783270	        FCB group
+  0.00	14	0	93	85	K2	68336	          Bacteroidota/Chlorobiota group
+  0.00	14	0	93	85	P	976	            Bacteroidota
+  0.00	14	0	80	75	C	117743	              Flavobacteriia
+  0.00	14	0	80	75	O	200644	                Flavobacteriales
+  0.00	14	0	68	68	F	2762318	                  Weeksellaceae
+  0.00	14	1	68	68	F1	2782232	                    Chryseobacterium group
+  0.00	13	3	67	67	G	59732	                      Chryseobacterium
+  0.00	10	10	53	53	S	253	                        Chryseobacterium indologenes
+  0.00	25	0	257	214	K	1783272	      Bacillati
+  0.00	20	1	175	150	P	201174	        Actinomycetota
+  0.00	19	8	169	144	C	1760	          Actinomycetes
+  0.00	10	4	88	67	O	85006	            Micrococcales
+  0.00	2	0	22	22	F	85016	              Cellulomonadaceae
+  0.00	2	2	21	21	G	1707	                Cellulomonas
+  0.00	2	0	11	10	F	1268	              Micrococcaceae
+  0.00	1	1	3	3	G	57493	                Kocuria
+  0.00	1	1	2	2	G	1269	                Micrococcus
+  0.00	1	0	1	1	F	2805426	              Kytococcaceae
+  0.00	1	0	1	1	G	57499	                Kytococcus
+  0.00	1	1	1	1	S	1276	                  Kytococcus sedentarius
+  0.00	1	0	31	12	F	85023	              Microbacteriaceae
+  0.00	1	1	11	8	G	33882	                Microbacterium
+  0.00	1	0	8	8	O	85009	            Propionibacteriales
+  0.00	1	0	8	8	F	31957	              Propionibacteriaceae
+  0.00	1	0	7	7	G	1912216	                Cutibacterium
+  0.00	1	1	6	6	S	1747	                  Cutibacterium acnes
+  0.00	5	0	75	59	P	1239	        Bacillota
+  0.00	4	0	55	45	C	91061	          Bacilli
+  0.00	3	0	41	33	O	1385	            Caryophanales
+  0.00	2	0	17	17	O1	539002	              Caryophanales incertae sedis
+  0.00	2	0	17	17	O2	539742	                Caryophanales Family XII. Incertae Sedis
+  0.00	2	2	17	17	G	33986	                  Exiguobacterium
+  0.00	1	0	3	3	F	90964	              Staphylococcaceae
+  0.00	1	0	3	3	G	1279	                Staphylococcus
+  0.00	1	1	2	2	S	1290	                  Staphylococcus hominis
+  0.00	1	0	13	11	O	186826	            Lactobacillales
+  0.00	1	0	10	9	F	1300	              Streptococcaceae
+  0.00	1	0	2	2	G	1357	                Lactococcus
+  0.00	1	1	2	2	S	1359	                  Lactococcus cremoris
+  0.00	1	0	2	2	C	909932	          Negativicutes
+  0.00	1	0	2	2	O	1843489	            Veillonellales
+  0.00	1	0	2	2	F	31977	              Veillonellaceae
+  0.00	1	1	2	2	G	29465	                Veillonella

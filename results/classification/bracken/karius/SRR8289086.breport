@@ -1,0 +1,26 @@
+100.00	79	0	R	1	root
+100.00	79	0	R1	131567	  cellular organisms
+100.00	79	0	D	2	    Bacteria
+81.15	64	0	K	1783272	      Bacillati
+50.02	39	0	P	201174	        Actinomycetota
+50.02	39	0	C	1760	          Actinomycetes
+50.02	39	0	O	85006	            Micrococcales
+50.02	39	0	F	1268	              Micrococcaceae
+50.02	39	0	G	32207	                Rothia
+50.02	39	39	S	43675	                  Rothia mucilaginosa
+31.13	24	0	P	1239	        Bacillota
+31.13	24	0	C	91061	          Bacilli
+31.13	24	0	O	186826	            Lactobacillales
+31.13	24	0	F	33958	              Lactobacillaceae
+31.13	24	0	G	2742598	                Limosilactobacillus
+31.13	24	24	S	1613	                  Limosilactobacillus fermentum
+18.85	14	0	K	3379134	      Pseudomonadati
+18.85	14	0	K1	1783270	        FCB group
+18.85	14	0	K2	68336	          Bacteroidota/Chlorobiota group
+18.85	14	0	P	976	            Bacteroidota
+18.85	14	0	C	117743	              Flavobacteriia
+18.85	14	0	O	200644	                Flavobacteriales
+18.85	14	0	F	2762318	                  Weeksellaceae
+18.85	14	0	F1	2782232	                    Chryseobacterium group
+18.85	14	0	G	59732	                      Chryseobacterium
+18.85	14	14	S	253	                        Chryseobacterium indologenes

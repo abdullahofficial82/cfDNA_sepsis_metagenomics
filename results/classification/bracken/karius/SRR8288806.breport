@@ -1,0 +1,17 @@
+100.00	4086	0	R	1	root
+100.00	4086	0	R1	131567	  cellular organisms
+100.00	4086	0	D	2	    Bacteria
+71.73	2930	0	K	1783272	      Bacillati
+71.73	2930	0	P	1239	        Bacillota
+71.73	2930	0	C	91061	          Bacilli
+71.73	2930	0	O	186826	            Lactobacillales
+71.73	2930	0	F	81852	              Enterococcaceae
+71.73	2930	0	G	1350	                Enterococcus
+71.73	2930	2930	S	1351	                  Enterococcus faecalis
+28.27	1155	0	K	3379134	      Pseudomonadati
+28.27	1155	0	P	1224	        Pseudomonadota
+28.27	1155	0	C	1236	          Gammaproteobacteria
+28.27	1155	0	O	91347	            Enterobacterales
+28.27	1155	0	F	543	              Enterobacteriaceae
+28.27	1155	0	G	561	                Escherichia
+28.27	1155	1155	S	562	                  Escherichia coli

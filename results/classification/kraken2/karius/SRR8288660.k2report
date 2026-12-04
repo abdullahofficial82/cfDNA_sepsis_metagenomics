@@ -1,0 +1,147 @@
+ 99.96	608635	608635	0	0	U	0	unclassified
+  0.04	220	0	1656	1474	R	1	root
+  0.04	220	1	1653	1472	R1	131567	  cellular organisms
+  0.04	217	7	1574	1422	D	2	    Bacteria
+  0.03	195	0	1287	1205	K	3379134	      Pseudomonadati
+  0.03	176	8	1105	1050	P	1224	        Pseudomonadota
+  0.02	97	7	602	583	C	28211	          Alphaproteobacteria
+  0.01	87	3	526	523	O	356	            Hyphomicrobiales
+  0.01	67	4	420	418	F	41294	              Nitrobacteraceae
+  0.01	63	28	396	394	G	374	                Bradyrhizobium
+  0.01	35	33	214	213	G1	2631580	                  unclassified Bradyrhizobium
+  0.00	1	1	6	6	S	3457316	                    Bradyrhizobium sp. WCU1
+  0.00	1	1	6	6	S	288000	                    Bradyrhizobium sp. BTAi1
+  0.00	13	3	72	72	F	119045	              Methylobacteriaceae
+  0.00	8	5	45	45	G	407	                Methylobacterium
+  0.00	1	0	1	1	S	39956	                  Methylobacterium mesophilicum
+  0.00	1	1	1	1	S1	908290	                    Methylobacterium mesophilicum SR1.6/6
+  0.00	1	1	5	5	S	374432	                  Methylobacterium tardum
+  0.00	1	1	2	2	S	410	                  Methylobacterium organophilum
+  0.00	2	2	19	19	G	2282523	                Methylorubrum
+  0.00	3	0	10	10	F	82115	              Rhizobiaceae
+  0.00	3	2	10	10	F1	227290	                Rhizobium/Agrobacterium group
+  0.00	1	1	3	3	G	379	                  Rhizobium
+  0.00	1	0	3	3	F	69277	              Phyllobacteriaceae
+  0.00	1	0	2	2	G	68287	                Mesorhizobium
+  0.00	1	1	2	2	G1	325217	                  unclassified Mesorhizobium
+  0.00	2	0	26	23	O	204457	            Sphingomonadales
+  0.00	2	0	11	10	F	41297	              Sphingomonadaceae
+  0.00	1	1	9	8	G	13687	                Sphingomonas
+  0.00	1	1	2	2	G	165696	                Novosphingobium
+  0.00	1	0	2	2	O	204458	            Caulobacterales
+  0.00	1	0	2	2	F	76892	              Caulobacteraceae
+  0.00	1	1	2	2	G	75	                Caulobacter
+  0.01	59	3	360	337	C	1236	          Gammaproteobacteria
+  0.00	28	4	165	157	O	91347	            Enterobacterales
+  0.00	22	2	124	124	F	1903411	              Yersiniaceae
+  0.00	20	19	119	119	G	613	                Serratia
+  0.00	1	1	1	1	S	615	                  Serratia marcescens
+  0.00	2	1	25	17	F	543	              Enterobacteriaceae
+  0.00	1	1	7	5	G	547	                Enterobacter
+  0.00	13	0	92	86	O	72274	            Pseudomonadales
+  0.00	13	1	92	86	F	135621	              Pseudomonadaceae
+  0.00	11	9	81	76	G	286	                Pseudomonas
+  0.00	1	1	3	3	S	3064349	                  Pseudomonas alabamensis
+  0.00	1	0	10	8	G1	196821	                  unclassified Pseudomonas
+  0.00	1	1	3	3	S	3127460	                    Pseudomonas sp. AE27
+  0.00	1	0	1	1	G	3236656	                Metapseudomonas
+  0.00	1	1	1	1	S	319939	                  Metapseudomonas otitidis
+  0.00	9	0	56	54	O	2887326	            Moraxellales
+  0.00	9	0	56	54	F	468	              Moraxellaceae
+  0.00	9	8	53	52	G	469	                Acinetobacter
+  0.00	1	1	3	3	S	3045147	                  Acinetobacter corruptisaponis
+  0.00	4	0	18	18	O	135614	            Lysobacterales
+  0.00	4	0	18	18	F	32033	              Lysobacteraceae
+  0.00	4	4	18	18	G	40323	                Stenotrophomonas
+  0.00	1	0	5	4	O	1775403	            Nevskiales
+  0.00	1	0	5	4	F	568386	              Nevskiaceae
+  0.00	1	0	3	3	G	243627	                Hydrocarboniphaga
+  0.00	1	1	3	3	S	243629	                  Hydrocarboniphaga effusa
+  0.00	1	0	3	3	O	135624	            Aeromonadales
+  0.00	1	0	3	3	F	84642	              Aeromonadaceae
+  0.00	1	1	3	3	G	642	                Aeromonas
+  0.00	12	1	101	88	C	28216	          Betaproteobacteria
+  0.00	11	2	86	77	O	80840	            Burkholderiales
+  0.00	6	0	30	27	F	119060	              Burkholderiaceae
+  0.00	6	4	23	23	G	48736	                Ralstonia
+  0.00	1	1	5	5	S	190721	                  Ralstonia insidiosa
+  0.00	1	1	3	3	G1	209769	                  unclassified Ralstonia
+  0.00	3	1	26	26	F	80864	              Comamonadaceae
+  0.00	2	0	16	16	G	12916	                Acidovorax
+  0.00	2	2	10	10	S	80878	                  Acidovorax temperans
+  0.00	19	0	156	137	K1	1783270	        FCB group
+  0.00	19	0	156	137	K2	68336	          Bacteroidota/Chlorobiota group
+  0.00	19	1	156	137	P	976	            Bacteroidota
+  0.00	18	0	122	117	C	117743	              Flavobacteriia
+  0.00	18	0	122	117	O	200644	                Flavobacteriales
+  0.00	18	0	107	106	F	2762318	                  Weeksellaceae
+  0.00	18	0	106	105	F1	2782232	                    Chryseobacterium group
+  0.00	18	3	106	105	G	59732	                      Chryseobacterium
+  0.00	15	15	88	87	S	253	                        Chryseobacterium indologenes
+  0.00	15	0	233	168	K	1783272	      Bacillati
+  0.00	14	0	173	129	P	201174	        Actinomycetota
+  0.00	12	2	158	114	C	1760	          Actinomycetes
+  0.00	6	0	43	39	O	85009	            Propionibacteriales
+  0.00	6	0	36	35	F	31957	              Propionibacteriaceae
+  0.00	6	1	33	33	G	1912216	                Cutibacterium
+  0.00	5	5	27	27	S	1747	                  Cutibacterium acnes
+  0.00	4	1	50	24	O	85006	            Micrococcales
+  0.00	1	0	1	1	F	85016	              Cellulomonadaceae
+  0.00	1	1	1	1	G	1707	                Cellulomonas
+  0.00	1	0	11	7	F	1268	              Micrococcaceae
+  0.00	1	1	2	2	G	1269	                Micrococcus
+  0.00	1	1	31	9	F	85023	              Microbacteriaceae
+  0.00	2	0	14	14	C	84995	          Rubrobacteria
+  0.00	2	0	14	14	O	84996	            Rubrobacterales
+  0.00	2	0	14	14	F	84997	              Rubrobacteraceae
+  0.00	2	0	14	14	G	42255	                Rubrobacter
+  0.00	2	2	14	14	S	42256	                  Rubrobacter radiotolerans
+  0.00	1	0	46	30	P	1239	        Bacillota
+  0.00	1	0	27	19	C	91061	          Bacilli
+  0.00	1	0	23	17	O	1385	            Caryophanales
+  0.00	1	0	8	7	F	90964	              Staphylococcaceae
+  0.00	1	0	8	7	G	1279	                Staphylococcus
+  0.00	1	1	3	3	S	45972	                  Staphylococcus pasteuri
+  0.00	2	0	58	33	D	2759	    Eukaryota
+  0.00	2	0	48	28	D1	33154	      Opisthokonta
+  0.00	1	0	28	16	K	4751	        Fungi
+  0.00	1	0	28	16	K1	451864	          Dikarya
+  0.00	1	0	23	13	P	4890	            Ascomycota
+  0.00	1	0	23	13	P1	716545	              saccharomyceta
+  0.00	1	0	19	11	P2	147538	                Pezizomycotina
+  0.00	1	0	19	11	P3	716546	                  leotiomyceta
+  0.00	1	0	2	2	C	147545	                    Eurotiomycetes
+  0.00	1	0	2	2	C1	451871	                      Eurotiomycetidae
+  0.00	1	0	2	2	O	5042	                        Eurotiales
+  0.00	1	0	2	2	F	1131492	                          Aspergillaceae
+  0.00	1	0	2	2	G	5052	                            Aspergillus
+  0.00	1	0	2	2	G1	2720871	                              Aspergillus subgen. Circumdati
+  0.00	1	1	2	2	S	1069201	                                Aspergillus luchuensis
+  0.00	1	0	20	12	K	33208	        Metazoa
+  0.00	1	0	20	12	K1	6072	          Eumetazoa
+  0.00	1	0	20	12	K2	33213	            Bilateria
+  0.00	1	0	20	12	K3	33511	              Deuterostomia
+  0.00	1	0	20	12	P	7711	                Chordata
+  0.00	1	0	20	12	P1	89593	                  Craniata
+  0.00	1	0	20	12	P2	7742	                    Vertebrata
+  0.00	1	0	20	12	P3	7776	                      Gnathostomata
+  0.00	1	0	20	12	P4	117570	                        Teleostomi
+  0.00	1	0	20	12	P5	117571	                          Euteleostomi
+  0.00	1	0	20	12	P6	8287	                            Sarcopterygii
+  0.00	1	0	20	12	P7	1338369	                              Dipnotetrapodomorpha
+  0.00	1	0	20	12	P8	32523	                                Tetrapoda
+  0.00	1	0	20	12	P9	32524	                                  Amniota
+  0.00	1	0	20	12	C	40674	                                    Mammalia
+  0.00	1	0	20	12	C1	32525	                                      Theria
+  0.00	1	0	20	12	C2	9347	                                        Eutheria
+  0.00	1	0	20	12	C3	1437010	                                          Boreoeutheria
+  0.00	1	0	20	12	C4	314146	                                            Euarchontoglires
+  0.00	1	0	20	12	O	9443	                                              Primates
+  0.00	1	0	20	12	O1	376913	                                                Haplorrhini
+  0.00	1	0	20	12	O2	314293	                                                  Simiiformes
+  0.00	1	0	20	12	O3	9526	                                                    Catarrhini
+  0.00	1	0	20	12	O4	314295	                                                      Hominoidea
+  0.00	1	0	20	12	F	9604	                                                        Hominidae
+  0.00	1	0	20	12	F1	207598	                                                          Homininae
+  0.00	1	0	20	12	G	9605	                                                            Homo
+  0.00	1	1	20	12	S	9606	                                                              Homo sapiens

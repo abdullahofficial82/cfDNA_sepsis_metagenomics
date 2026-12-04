@@ -1,0 +1,11 @@
+100.00	9440	0	R	1	root
+100.00	9440	0	R1	131567	  cellular organisms
+100.00	9440	0	D	2	    Bacteria
+100.00	9440	0	K	3379134	      Pseudomonadati
+100.00	9440	0	P	1224	        Pseudomonadota
+100.00	9440	0	C	1236	          Gammaproteobacteria
+100.00	9440	0	O	91347	            Enterobacterales
+100.00	9440	0	F	543	              Enterobacteriaceae
+100.00	9440	0	G	570	                Klebsiella
+100.00	9440	0	G1	3390273	                  Klebsiella pneumoniae complex
+100.00	9440	9440	S	1463165	                    Klebsiella quasipneumoniae

@@ -46,3 +46,10 @@ classification:
   confidence: 0.1          # Kraken2 --confidence: reduces false-positive species calls
   bracken_read_len: 75     # Karius reads are 75 bp
   bracken_min_reads: 10    # Bracken threshold: species need >= 10 reads
+
+# Pathogen calling (step 06): a species is called in a septic sample when it has enough
+# evidence AND clearly exceeds what the healthy controls show (reagent/kit background).
+calling:
+  min_reads: 3              # at least this many reads
+  min_minimizers: 20        # distinct minimizers: reads spread over the genome, not one spot
+  fold_over_controls: 10    # RPM must be >= 10x the highest RPM in any healthy control

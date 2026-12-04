@@ -1,0 +1,23 @@
+ 89.40	194	194	0	0	U	0	unclassified
+ 10.60	23	0	236	220	R	1	root
+ 10.60	23	0	236	220	R1	131567	  cellular organisms
+ 10.60	23	1	236	220	D	2	    Bacteria
+  9.68	21	0	221	206	K	3379134	      Pseudomonadati
+  9.68	21	0	221	206	P	1224	        Pseudomonadota
+  9.68	21	0	213	198	C	1236	          Gammaproteobacteria
+  9.68	21	4	184	171	O	91347	            Enterobacterales
+  5.99	13	5	136	127	F	543	              Enterobacteriaceae
+  3.69	8	7	105	100	G	570	                Klebsiella
+  0.46	1	1	7	7	S	548	                  Klebsiella aerogenes
+  0.92	2	0	8	5	F	1903409	              Erwiniaceae
+  0.92	2	0	7	4	G	53335	                Pantoea
+  0.92	2	2	6	3	S	59814	                  Pantoea dispersa
+  0.92	2	0	20	20	F	1903411	              Yersiniaceae
+  0.92	2	2	20	20	G	613	                Serratia
+  0.46	1	0	7	6	K	1783272	      Bacillati
+  0.46	1	0	5	4	P	1239	        Bacillota
+  0.46	1	0	5	4	C	91061	          Bacilli
+  0.46	1	0	5	4	O	186826	            Lactobacillales
+  0.46	1	0	5	4	F	33958	              Lactobacillaceae
+  0.46	1	0	5	4	G	1243	                Leuconostoc
+  0.46	1	1	4	3	S	33968	                  Leuconostoc pseudomesenteroides

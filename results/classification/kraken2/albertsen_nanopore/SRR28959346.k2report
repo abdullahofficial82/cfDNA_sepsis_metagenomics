@@ -1,0 +1,11 @@
+ 91.67	165	165	0	0	U	0	unclassified
+  8.33	15	0	74	70	R	1	root
+  8.33	15	0	74	70	R1	131567	  cellular organisms
+  8.33	15	0	74	70	D	2	    Bacteria
+  8.33	15	0	74	70	K	3379134	      Pseudomonadati
+  8.33	15	0	74	70	P	1224	        Pseudomonadota
+  8.33	15	0	74	70	C	1236	          Gammaproteobacteria
+  8.33	15	1	72	68	O	91347	            Enterobacterales
+  7.78	14	0	71	67	F	543	              Enterobacteriaceae
+  7.78	14	11	68	64	G	570	                Klebsiella
+  1.67	3	3	7	7	S	575	                  Klebsiella planticola

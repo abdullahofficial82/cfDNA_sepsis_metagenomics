@@ -1,0 +1,4 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Chryseobacterium indologenes	253	S	11	3	14	0.17722
+Limosilactobacillus fermentum	1613	S	10	14	24	0.30380
+Rothia mucilaginosa	43675	S	11	28	39	0.49367

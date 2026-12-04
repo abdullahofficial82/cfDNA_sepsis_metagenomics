@@ -1,0 +1,11 @@
+ 90.81	1295	1295	0	0	U	0	unclassified
+  9.19	131	0	1201	1173	R	1	root
+  9.19	131	0	1197	1169	R1	131567	  cellular organisms
+  9.19	131	5	1197	1169	D	2	    Bacteria
+  8.84	126	1	1142	1114	K	3379134	      Pseudomonadati
+  8.77	125	1	1137	1109	P	1224	        Pseudomonadota
+  8.70	124	3	1129	1101	C	1236	          Gammaproteobacteria
+  8.49	121	12	1108	1080	O	91347	            Enterobacterales
+  7.64	109	102	1053	1025	F	543	              Enterobacteriaceae
+  0.49	7	1	112	107	G	561	                Escherichia
+  0.42	6	6	85	80	S	562	                  Escherichia coli

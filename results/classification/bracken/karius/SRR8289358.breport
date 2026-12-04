@@ -1,0 +1,14 @@
+100.00	22	0	R	1	root
+100.00	22	0	R1	131567	  cellular organisms
+100.00	22	0	D	2759	    Eukaryota
+100.00	22	0	D1	33154	      Opisthokonta
+100.00	22	0	K	4751	        Fungi
+100.00	22	0	K1	451864	          Dikarya
+100.00	22	0	P	4890	            Ascomycota
+100.00	22	0	P1	716545	              saccharomyceta
+100.00	22	0	P2	147537	                Saccharomycotina
+100.00	22	0	C	3239874	                  Pichiomycetes
+100.00	22	0	O	2916678	                    Serinales
+100.00	22	0	F	766764	                      Debaryomycetaceae
+100.00	22	0	G	5475	                        Candida
+100.00	22	22	S	5476	                          Candida albicans

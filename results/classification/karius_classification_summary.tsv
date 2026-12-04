@@ -1,0 +1,11 @@
+run_accession	group	pathogen	reads	pct_classified	pct_human	pct_bacteria	pct_fungi	pct_viruses
+SRR8288636	healthy	none	547494	0.07	0.0	0.07	0.0	0.0
+SRR8288643	septic	Streptococcus pneumoniae	638280	0.03	0.0	0.03	0.0	0.0
+SRR8288660	healthy	none	608855	0.04	0.0	0.04	0.0	0.0
+SRR8288664	healthy	none	699541	0.04	0.0	0.04	0.0	0.0
+SRR8288711	healthy	none	539043	0.05	0.0	0.05	0.0	0.0
+SRR8288806	septic	Enterococcus faecalis	461572	0.94	0.0	0.93	0.0	0.0
+SRR8289021	septic	Klebsiella pneumoniae	621457	1.55	0.0	1.55	0.0	0.0
+SRR8289086	septic	Staphylococcus aureus	753763	0.04	0.0	0.04	0.0	0.0
+SRR8289358	septic	Candida albicans	527073	0.02	0.0	0.02	0.0	0.0
+SRR8289439	septic	Escherichia coli	775091	0.07	0.0	0.07	0.0	0.0

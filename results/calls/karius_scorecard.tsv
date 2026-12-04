@@ -1,0 +1,7 @@
+run_accession	blood_culture	result	top_detected	top_reads	other_detected
+SRR8288643	Streptococcus pneumoniae	match (species)	Streptococcus pneumoniae	9	none
+SRR8288806	Enterococcus faecalis	match (species)	Enterococcus faecalis	2930	Escherichia coli
+SRR8289021	Klebsiella pneumoniae	match (genus / species complex)	Klebsiella quasipneumoniae	9440	none
+SRR8289086	Staphylococcus aureus	missed	Rothia mucilaginosa	39	Rothia mucilaginosa; Limosilactobacillus fermentum
+SRR8289358	Candida albicans	match (species)	Candida albicans	22	none
+SRR8289439	Escherichia coli	match (species)	Escherichia coli	381	none

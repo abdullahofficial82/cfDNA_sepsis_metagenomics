@@ -1,0 +1,11 @@
+ 88.41	61	61	0	0	U	0	unclassified
+ 11.59	8	0	72	71	R	1	root
+ 11.59	8	0	72	71	R1	131567	  cellular organisms
+ 11.59	8	1	72	71	D	2	    Bacteria
+ 10.14	7	0	70	69	K	1783272	      Bacillati
+ 10.14	7	0	70	69	P	1239	        Bacillota
+ 10.14	7	0	70	69	C	91061	          Bacilli
+ 10.14	7	0	70	69	O	186826	            Lactobacillales
+ 10.14	7	0	69	68	F	1300	              Streptococcaceae
+ 10.14	7	5	69	68	G	1301	                Streptococcus
+  2.90	2	2	22	22	S	1313	                  Streptococcus pneumoniae
