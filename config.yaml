@@ -34,3 +34,15 @@ selection:
     - SRR8288660
     - SRR8288664
     - SRR8288711
+
+# Classification (runs on Google Colab - Kraken2/Bracken are Linux-only)
+classification:
+  kraken2_version: v2.17.1
+  # PlusPF-8 = RefSeq archaea, bacteria, viruses, plasmids, human, UniVec_Core + protozoa & fungi, capped at 8 GB
+  kraken_db_url: https://genome-idx.s3.amazonaws.com/kraken/k2_pluspf_08_GB_20261022.tar.gz
+  kraken_db_dir: /content/kraken2_db
+  kraken2_bin: /content/tools/kraken2/kraken2
+  bracken_dir: /content/tools/Bracken
+  confidence: 0.1          # Kraken2 --confidence: reduces false-positive species calls
+  bracken_read_len: 75     # Karius reads are 75 bp
+  bracken_min_reads: 10    # Bracken threshold: species need >= 10 reads
