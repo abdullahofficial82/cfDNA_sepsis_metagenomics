@@ -1,0 +1,10 @@
+# Large/raw data stays local
+data/
+*.fastq
+*.fastq.gz
+# Python
+__pycache__/
+.venv/
+*.pyc
+# Kraken2 databases (Colab)
+kraken2_db/

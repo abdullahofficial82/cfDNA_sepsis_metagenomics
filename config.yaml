@@ -1,0 +1,36 @@
+# Project configuration for cfDNA_sepsis_metagenomics
+# All paths are relative to the project root (the folder containing this file).
+
+datasets:
+  karius:
+    accession: PRJNA507824        # Illumina plasma cfDNA, sepsis vs healthy (Blauwkamp et al. 2019)
+    description: "Karius plasma microbial cfDNA (human reads removed before deposition)"
+  albertsen_nanopore:
+    accession: PRJNA1108520       # Nanopore plasma cfDNA, Aalborg (Nielsen ... Albertsen, Microbiol Spectr 2025)
+    description: "Aalborg Nanopore plasma mcfDNA, microbial reads from positive tests"
+
+paths:
+  metadata: data/metadata
+  raw_reads: data/raw
+  results: results
+
+# Septic/healthy labels for the Karius runs come from the public re-analysis
+# "Metagenomic evidence for a polymicrobial signature of sepsis" (Goh et al.),
+# which corresponds to Table S5 of the Karius study (Blauwkamp et al. 2019).
+labels_url: https://raw.githubusercontent.com/cednotsed/Polymicrobial-Signature-of-Sepsis/master/datasets/karius_parsed_metadata.csv
+
+# Selected Karius runs: 6 blood-culture-confirmed septic patients (different pathogens)
+# and 4 healthy donors with similar sequencing depth.
+selection:
+  septic:
+    - SRR8289439   # Escherichia coli
+    - SRR8289021   # Klebsiella pneumoniae
+    - SRR8289086   # Staphylococcus aureus
+    - SRR8288643   # Streptococcus pneumoniae
+    - SRR8288806   # Enterococcus faecalis
+    - SRR8289358   # Candida albicans (fungus)
+  healthy:
+    - SRR8288636
+    - SRR8288660
+    - SRR8288664
+    - SRR8288711

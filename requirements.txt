@@ -1,0 +1,5 @@
+# Local (Windows / VS Code) environment
+requests>=2.31
+pandas>=2.0
+pyyaml>=6.0
+matplotlib>=3.7
