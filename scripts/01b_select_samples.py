@@ -1,7 +1,7 @@
 """
 Step 01b - Attach septic/healthy labels to the Karius runs and save the selected samples.
 
-Labels: karius_parsed_metadata.csv from the public re-analysis by Goh et al.
+Labels: karius_parsed_metadata.csv from the public re-analysis by Tan et al.
 (github.com/cednotsed/Polymicrobial-Signature-of-Sepsis), which corresponds to
 Table S5 of the Karius study (Blauwkamp et al., Nature Microbiology 2019).
 

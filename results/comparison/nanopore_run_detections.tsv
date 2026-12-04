@@ -1,0 +1,78 @@
+run_accession	pathogen	level	species_reads	genus_reads	family_reads
+SRR28959328	Pseudomonas aeruginosa	species	1	9	11
+SRR28959329	Staphylococcus epidermidis	species	472	0	540
+SRR28959329	Staphylococcus aureus	family only	0	0	540
+SRR28959330	Escherichia coli	species	1	1	3
+SRR28959330	Citrobacter koseri	family only	0	0	3
+SRR28959330	Raoultella planticola	family only	0	0	3
+SRR28959330	Klebsiella spp.	family only	0	0	3
+SRR28959331	Escherichia coli	family only	0	0	4
+SRR28959331	Citrobacter koseri	family only	0	0	4
+SRR28959331	Raoultella planticola	family only	0	0	4
+SRR28959331	Klebsiella spp.	family only	0	0	4
+SRR28959332	Escherichia coli	family only	0	0	11
+SRR28959332	Citrobacter koseri	family only	0	0	11
+SRR28959332	Raoultella planticola	family only	0	0	11
+SRR28959332	Klebsiella spp.	family only	0	0	11
+SRR28959333	Proteus mirabilis	species	1	1	1
+SRR28959334	Escherichia coli	species	6	7	109
+SRR28959334	Citrobacter koseri	family only	0	0	109
+SRR28959334	Raoultella planticola	family only	0	0	109
+SRR28959334	Klebsiella spp.	family only	0	0	109
+SRR28959335	Escherichia coli	species	1	2	27
+SRR28959335	Citrobacter koseri	family only	0	0	27
+SRR28959335	Raoultella planticola	family only	0	0	27
+SRR28959335	Klebsiella spp.	family only	0	0	27
+SRR28959336	Escherichia coli	species	3	5	95
+SRR28959336	Citrobacter koseri	family only	0	0	95
+SRR28959336	Raoultella planticola	family only	0	0	95
+SRR28959336	Klebsiella spp.	family only	0	0	95
+SRR28959337	Staphylococcus epidermidis	species	90	105	107
+SRR28959337	Staphylococcus aureus	family only	0	0	107
+SRR28959338	Escherichia coli	family only	0	0	1
+SRR28959338	Citrobacter koseri	family only	0	0	1
+SRR28959338	Raoultella planticola	family only	0	0	1
+SRR28959338	Klebsiella spp.	family only	0	0	1
+SRR28959339	Escherichia coli	family only	0	0	13
+SRR28959339	Citrobacter koseri	family only	0	0	13
+SRR28959339	Raoultella planticola	family only	0	0	13
+SRR28959339	Klebsiella spp.	genus	0	8	13
+SRR28959339	Leuconostoc pseudomesenteroides	species	1	1	1
+SRR28959339	Pantoea dispersa	species	2	2	2
+SRR28959339	Serratia spp.	genus	0	2	2
+SRR28959340	Escherichia coli	species	12	16	199
+SRR28959340	Citrobacter koseri	family only	0	0	199
+SRR28959340	Raoultella planticola	family only	0	0	199
+SRR28959340	Klebsiella spp.	family only	0	0	199
+SRR28959341	Clostridioides difficile	genus	0	1	1
+SRR28959342	Staphylococcus epidermidis	genus	0	5	5
+SRR28959342	Staphylococcus aureus	genus	0	5	5
+SRR28959343	Escherichia coli	species	1	2	10
+SRR28959343	Citrobacter koseri	family only	0	0	10
+SRR28959343	Raoultella planticola	family only	0	0	10
+SRR28959343	Klebsiella spp.	family only	0	0	10
+SRR28959344	Escherichia coli	species	13	23	234
+SRR28959344	Human gammaherpesvirus 8 (KSHV)	family only	0	0	2
+SRR28959344	Human betaherpesvirus 5 (CMV)	species	2	2	2
+SRR28959344	Citrobacter koseri	family only	0	0	234
+SRR28959344	Raoultella planticola	family only	0	0	234
+SRR28959344	Klebsiella spp.	family only	0	0	234
+SRR28959345	Streptococcus anginosus	family only	0	0	7
+SRR28959345	Streptococcus pneumoniae	species	2	7	7
+SRR28959346	Escherichia coli	family only	0	0	14
+SRR28959346	Citrobacter koseri	family only	0	0	14
+SRR28959346	Raoultella planticola	species	3	14	14
+SRR28959346	Klebsiella spp.	genus	0	14	14
+SRR28959347	Escherichia coli	family only	0	0	1
+SRR28959347	Citrobacter koseri	family only	0	0	1
+SRR28959347	Raoultella planticola	family only	0	0	1
+SRR28959347	Klebsiella spp.	family only	0	0	1
+SRR28959348	Escherichia coli	family only	0	0	9
+SRR28959348	Citrobacter koseri	family only	0	0	9
+SRR28959348	Haemophilus influenzae	genus	0	1	1
+SRR28959348	Raoultella planticola	family only	0	0	9
+SRR28959348	Klebsiella spp.	family only	0	0	9
+SRR28959349	Escherichia coli	family only	0	0	19
+SRR28959349	Citrobacter koseri	family only	0	0	19
+SRR28959349	Raoultella planticola	family only	0	0	19
+SRR28959349	Klebsiella spp.	family only	0	0	19

@@ -15,7 +15,7 @@ paths:
   results: results
 
 # Septic/healthy labels for the Karius runs come from the public re-analysis
-# "Metagenomic evidence for a polymicrobial signature of sepsis" (Goh et al.),
+# "Metagenomic evidence for a polymicrobial signature of sepsis" (Tan et al., Microb Genom 2021),
 # which corresponds to Table S5 of the Karius study (Blauwkamp et al. 2019).
 labels_url: https://raw.githubusercontent.com/cednotsed/Polymicrobial-Signature-of-Sepsis/master/datasets/karius_parsed_metadata.csv
 

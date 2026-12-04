@@ -1,0 +1,25 @@
+pathogen	patients_in_paper	runs_species	runs_genus	runs_family_only	result
+Escherichia coli	13	7	0	8	found (species)
+Staphylococcus epidermidis	2	2	1	0	found (species)
+Human betaherpesvirus 5 (CMV)	1	1	0	0	found (species)
+Leuconostoc pseudomesenteroides	1	1	0	0	found (species)
+Pantoea dispersa	1	1	0	0	found (species)
+Proteus mirabilis	1	1	0	0	found (species)
+Pseudomonas aeruginosa	1	1	0	0	found (species)
+Raoultella planticola	1	1	0	14	found (species)
+Streptococcus pneumoniae	1	1	0	0	found (species)
+Acinetobacter bereziniae	1	0	0	0	not found
+Brevibacterium paucivorans	1	0	0	0	not found
+Citrobacter koseri	1	0	0	15	family only (ambiguous)
+Clostridioides difficile	1	0	1	0	found (genus)
+Enterococcus faecalis	1	0	0	0	not found
+Enterococcus faecium	1	0	0	0	not found
+Haemophilus influenzae	1	0	1	0	found (genus)
+Helicobacter pylori	1	0	0	0	not found
+Human gammaherpesvirus 8 (KSHV)	1	0	0	1	family only (ambiguous)
+Klebsiella spp.	1	0	2	13	found (genus)
+Rothia dentocariosa	1	0	0	0	not found
+Serratia spp.	1	0	1	0	found (genus)
+Staphylococcus aureus	1	0	1	2	found (genus)
+Streptococcus anginosus	1	0	0	1	family only (ambiguous)
+Veillonella atypica	1	0	0	0	not found

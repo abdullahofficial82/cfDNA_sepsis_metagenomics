@@ -1,0 +1,27 @@
+# How each pathogen in the paper is named in the Kraken2 (NCBI) taxonomy.
+# species_names: report names that count as the species (synonyms separated by |); empty = genus-level only
+pathogen	species_names	genus	family
+Enterococcus faecalis	Enterococcus faecalis	Enterococcus	Enterococcaceae
+Enterococcus faecium	Enterococcus faecium	Enterococcus	Enterococcaceae
+Escherichia coli	Escherichia coli	Escherichia	Enterobacteriaceae
+Staphylococcus epidermidis	Staphylococcus epidermidis	Staphylococcus	Staphylococcaceae
+Staphylococcus aureus	Staphylococcus aureus	Staphylococcus	Staphylococcaceae
+Human gammaherpesvirus 8 (KSHV)	Human gammaherpesvirus 8|Rhadinovirus humangamma8	Rhadinovirus	Orthoherpesviridae
+Human betaherpesvirus 5 (CMV)	Human betaherpesvirus 5|Cytomegalovirus humanbeta5	Cytomegalovirus	Orthoherpesviridae
+Citrobacter koseri	Citrobacter koseri	Citrobacter	Enterobacteriaceae
+Haemophilus influenzae	Haemophilus influenzae	Haemophilus	Pasteurellaceae
+Rothia dentocariosa	Rothia dentocariosa	Rothia	Micrococcaceae
+Streptococcus anginosus	Streptococcus anginosus	Streptococcus	Streptococcaceae
+Streptococcus pneumoniae	Streptococcus pneumoniae	Streptococcus	Streptococcaceae
+Veillonella atypica	Veillonella atypica	Veillonella	Veillonellaceae
+Proteus mirabilis	Proteus mirabilis	Proteus	Morganellaceae
+Helicobacter pylori	Helicobacter pylori	Helicobacter	Helicobacteraceae
+Pseudomonas aeruginosa	Pseudomonas aeruginosa	Pseudomonas	Pseudomonadaceae
+Raoultella planticola	Raoultella planticola|Klebsiella planticola	Klebsiella	Enterobacteriaceae
+Clostridioides difficile	Clostridioides difficile	Clostridioides	Peptostreptococcaceae
+Klebsiella spp.		Klebsiella	Enterobacteriaceae
+Acinetobacter bereziniae	Acinetobacter bereziniae	Acinetobacter	Moraxellaceae
+Brevibacterium paucivorans	Brevibacterium paucivorans	Brevibacterium	Brevibacteriaceae
+Leuconostoc pseudomesenteroides	Leuconostoc pseudomesenteroides	Leuconostoc	Lactobacillaceae
+Pantoea dispersa	Pantoea dispersa	Pantoea	Erwiniaceae
+Serratia spp.		Serratia	Yersiniaceae

@@ -1,0 +1,42 @@
+# mNGS findings per patient, transcribed from Table 2 of Nielsen et al. 2025,
+# Microbiol Spectr 13(5):e03295-24, doi:10.1128/spectrum.03295-24 (CC BY 4.0).
+# Only mNGS-positive patients are listed (their microbial reads are in PRJNA1108520).
+# SRA sample names (s001-s061) are not linked to patient IDs, so comparison is cohort-level.
+patient	group	pathogen
+p001	BSI-confirmed	Enterococcus faecalis
+p002	BSI-confirmed	Escherichia coli
+p020	BSI-confirmed	Escherichia coli
+p028	BSI-confirmed	Escherichia coli
+p098	BSI-confirmed	Escherichia coli
+p104	BSI-confirmed	Staphylococcus epidermidis
+p104	BSI-confirmed	Human gammaherpesvirus 8 (KSHV)
+p139	BSI-confirmed	Escherichia coli
+p139	BSI-confirmed	Enterococcus faecium
+p139	BSI-confirmed	Human betaherpesvirus 5 (CMV)
+p141	BSI-confirmed	Staphylococcus aureus
+p172	BSI-confirmed	Escherichia coli
+p175	BSI-confirmed	Staphylococcus epidermidis
+p183	BSI-confirmed	Escherichia coli
+p183	BSI-confirmed	Citrobacter koseri
+p019	BSI-suspected	Escherichia coli
+p019	BSI-suspected	Haemophilus influenzae
+p019	BSI-suspected	Rothia dentocariosa
+p019	BSI-suspected	Streptococcus anginosus
+p019	BSI-suspected	Veillonella atypica
+p049	BSI-suspected	Proteus mirabilis
+p072	BSI-suspected	Escherichia coli
+p091	BSI-suspected	Escherichia coli
+p092	BSI-suspected	Escherichia coli
+p092	BSI-suspected	Helicobacter pylori
+p105	BSI-suspected	Pseudomonas aeruginosa
+p127	BSI-suspected	Raoultella planticola
+p128	BSI-suspected	Streptococcus pneumoniae
+p140	BSI-suspected	Escherichia coli
+p143	BSI-suspected	Clostridioides difficile
+p164	BSI-suspected	Escherichia coli
+p173	BSI-suspected	Klebsiella spp.
+p173	BSI-suspected	Acinetobacter bereziniae
+p173	BSI-suspected	Brevibacterium paucivorans
+p173	BSI-suspected	Leuconostoc pseudomesenteroides
+p173	BSI-suspected	Pantoea dispersa
+p173	BSI-suspected	Serratia spp.
